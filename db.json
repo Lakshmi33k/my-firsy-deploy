@@ -1,0 +1,14 @@
+{
+  "companies": [
+    { "id": 1, "name": "TechCorp", "location": "Hyderabad", "industry": "IT" },
+    { "id": 2, "name": "HealthPlus", "location": "Bangalore", "industry": "Healthcare" },
+    { "id": 3, "name": "EduSmart", "location": "Chennai", "industry": "Education" },
+    { "id": 4, "name": "FinEdge", "location": "Mumbai", "industry": "Finance" },
+    { "id": 5, "name": "AgroGreen", "location": "Delhi", "industry": "Agriculture" },
+    { "id": 6, "name": "SoftSolutions", "location": "Hyderabad", "industry": "IT" },
+    { "id": 7, "name": "LifeCare", "location": "Bangalore", "industry": "Healthcare" },
+    { "id": 8, "name": "EduBridge", "location": "Chennai", "industry": "Education" },
+    { "id": 9, "name": "GrowFinance", "location": "Delhi", "industry": "Finance" },
+    { "id": 10, "name": "FarmTech", "location": "Mumbai", "industry": "Agriculture" }
+  ]
+}
